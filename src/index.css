@@ -1,0 +1,499 @@
+/* Reset and Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Color Variables */
+:root {
+  --primary-color: #9ac499;
+  --primary-dark: #5c705b;
+  --secondary-color: #a6a6a6;
+  --text-dark: #2d3748;
+  --text-light: #64748b;
+  --background-light: #f8f9fa;
+  --white: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Modern Header - Styles moved to Header.css */
+
+/* Mensagens de erro */
+.erro-msg {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f8f9fa;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.hero h1 span {
+  color: #007bff;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Card */
+.card {
+  background: white;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card p {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Botão */
+.btn-primary {
+  display: inline-block;
+  background: var(--primary-color);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  color: white;
+  font-size: 14px;
+}
+
+/* ==================== */
+/* ESTILOS ESPECÍFICOS  */
+/* ==================== */
+
+/* Página de Busca (busca.html) */
+#pagina-busca {
+  background-color: #f9fdfc;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#pagina-busca .site-header {
+  background: #0066cc;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Ícones lado direito */
+#pagina-busca .icon-btn {
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+#pagina-busca .icon-btn:hover {
+  background: aqua;
+  transform: scale(1.1);
+}
+
+#pagina-busca .site-title {
+  width: 100%;
+  text-align: center;
+  margin: 15px 0;
+  font-size: 20px;
+  color: white;
+}
+
+#pagina-busca .nav-menu {
+  align-items: center;
+  gap: 20px;
+  color: #00b894;
+}
+
+#pagina-busca .nav-menu a:hover {
+  color: #00b894;
+}
+
+#pagina-busca .content {
+  flex: 1;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+#pagina-busca .form-busca {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+#pagina-busca .form-busca input {
+  padding: 8px 12px;
+  border: 2px solid #0066cc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#pagina-busca .form-busca input:focus {
+  border-color: #00b894;
+  box-shadow: 0 0 5px rgba(0, 184, 148, 0.5);
+}
+
+#pagina-busca .form-busca button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#pagina-busca .form-busca button:hover {
+  background: #00b894;
+}
+
+#pagina-busca .resultados {
+  margin-top: 20px;
+  font-style: italic;
+  color: #555;
+}
+
+#pagina-busca .site-footer {
+  background: #0066cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Página de Cadastro de Pet (cadastro-pet.html) */
+#pagina-cadastro main {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#pagina-cadastro h1 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+#pagina-cadastro .btn-profile {
+  margin-left: auto;
+  text-decoration: none;
+  background: #00b894;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#pagina-cadastro .btn-profile:hover {
+  background: #004c99;
+}
+
+#pagina-cadastro .nav-menu a:hover {
+  color: #00b894;
+}
+
+#pagina-cadastro form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Página de Perfil (perfil.html) */
+#pagina-perfil .perfil-info {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #eefaff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#pagina-perfil h1 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+#pagina-perfil .nav-menu a:hover {
+  color: #00b894;
+}
+
+#pagina-perfil .content {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#pagina-perfil .content h2 {
+  color: #0066cc;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  border-bottom: 2px solid #00b894;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+#pagina-perfil .content p {
+  font-size: 1rem;
+  margin: 10px 0;
+  color: #333;
+}
+
+#pagina-perfil .content button {
+  margin: 10px 5px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#pagina-perfil .content button:first-of-type {
+  padding: 10px 25px;
+  background: aqua;
+  color: #004c99;
+}
+
+#pagina-perfil .content button:first-of-type:hover {
+  background: #004c99;
+  color: white;
+}
+
+#pagina-perfil .content button:last-of-type {
+  padding: 10px 25px;
+  background: red;
+  color: white;
+}
+
+#pagina-perfil .content button:last-of-type:hover {
+  background: #009970;
+}
+
+
+/* Página de Alertas  */
+#pagina-alertas .site-header {
+  background:linear-gradient(90deg, #007bff, #00d4ff);
+  border-bottom: 3px solid #ff4d4d;
+  border-radius: 0 0 10px 10px;
+}
+
+#pagina-alertas .site-title {
+  font-size: 1.8rem;
+  text-align: center;
+  align-items: center;
+  color: #fff;
+  margin: 15px 0;
+}
+
+#pagina-alertas .alert-box {
+  background: #fff;
+  border-left: 6px solid #ff4d4d;
+  /* destaque lateral vermelho */
+  padding: 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+#pagina-alertas .alert-box:hover {
+  transform: translateY(-3px);
+}
+
+#pagina-alertas .alert-box h2 {
+  color: #ff4d4d;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+#pagina-alertas .alert-box ul {
+  list-style: none;
+  padding: 0;
+  color: #333;
+}
+
+#pagina-alertas .alert-box li {
+  background: #fff5f5;
+  border: 1px solid #ffcccc;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+
+#pagina-alertas .alert-box li:hover {
+  background: #ffecec;
+}
+
+#pagina-alertas .nav-menu a:hover {
+  color: #ff4d4d;
+}
+
+/* Ícones lado direito */
+#pagina-alertas .icon-btn {
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+#pagina-alertas .icon-btn:hover {
+  background: aqua;
+  transform: scale(1.1);
+}
+
+/* Estilos para formulários */
+.form-cadastro {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-cadastro label {
+  font-weight: bold;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.form-cadastro input,
+.form-cadastro select {
+  padding: 10px;
+  border: 2px solid var(--secondary-color);
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.form-cadastro input:focus,
+.form-cadastro select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(154, 196, 153, 0.3);
+}
+
+.form-busca {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.form-busca label {
+  font-weight: bold;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.form-busca input {
+  padding: 8px 12px;
+  border: 2px solid var(--primary-color);
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-busca input:focus {
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 5px rgba(154, 196, 153, 0.5);
+}
+
+.form-busca button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-busca button:hover {
+  background: var(--primary-dark);
+}
+
+/* Layout geral */
+.content {
+  flex: 1;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.site-title {
+  text-align: center;
+  color: var(--primary-dark);
+  margin-bottom: 20px;
+}
+
+.site-footer {
+  background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+  text-align: center;
+  padding: 15px;
+  color: white;
+  font-size: 14px;
+}

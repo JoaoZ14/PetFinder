@@ -1,0 +1,8 @@
+.site-footer {
+  background: linear-gradient(90deg, var(--primary-color), var(--primary-dark));
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  color: white;
+  font-size: 14px;
+}
